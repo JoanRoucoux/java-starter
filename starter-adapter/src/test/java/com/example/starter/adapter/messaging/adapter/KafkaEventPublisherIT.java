@@ -43,7 +43,7 @@ class KafkaEventPublisherIT {
     private static final KafkaMessagingProperties PROPERTIES = new KafkaMessagingProperties("positions");
 
     @Container
-    static KafkaContainer kafka = new KafkaContainer("apache/kafka:4.3.1");
+    static KafkaContainer kafka = new KafkaContainer("apache/kafka:4.3.1").withStartupAttempts(3);
 
     private static JsonMapper json;
     private static DefaultKafkaProducerFactory<String, String> producerFactory;

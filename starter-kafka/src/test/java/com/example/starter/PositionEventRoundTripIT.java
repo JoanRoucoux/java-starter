@@ -39,7 +39,7 @@ class PositionEventRoundTripIT {
 
     @Container
     @ServiceConnection
-    static KafkaContainer kafka = new KafkaContainer("apache/kafka:4.3.1");
+    static KafkaContainer kafka = new KafkaContainer("apache/kafka:4.3.1").withStartupAttempts(3);
 
     @Autowired
     private PublishEventPort publishEvent;
