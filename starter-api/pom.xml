@@ -5,7 +5,7 @@
   <parent>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-parent</artifactId>
-    <version>4.2.0</version>
+    <version>4.2.1</version>
     <relativePath />
   </parent>
 
@@ -24,14 +24,13 @@
     <starter-schema.version>0.1.0-SNAPSHOT</starter-schema.version>
 
     <archunit.version>1.5.1</archunit.version>
-    <wiremock.version>3.13.2</wiremock.version>
-    <testcontainers.version>1.21.4</testcontainers.version>
+    <wiremock.version>3.13.3</wiremock.version>
     <cucumber.version>8.1.0</cucumber.version>
 
-    <openapi-generator-maven-plugin.version>7.27.0</openapi-generator-maven-plugin.version>
+    <openapi-generator-maven-plugin.version>7.28.0</openapi-generator-maven-plugin.version>
     <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
     <spotless-maven-plugin.version>3.12.0</spotless-maven-plugin.version>
-    <palantir-java-format.version>2.96.0</palantir-java-format.version>
+    <palantir-java-format.version>2.103.0</palantir-java-format.version>
   </properties>
 
   <dependencies>
@@ -164,12 +163,12 @@
     </dependency>
     <dependency>
       <groupId>org.testcontainers</groupId>
-      <artifactId>postgresql</artifactId>
+      <artifactId>testcontainers-postgresql</artifactId>
       <scope>test</scope>
     </dependency>
     <dependency>
       <groupId>org.testcontainers</groupId>
-      <artifactId>junit-jupiter</artifactId>
+      <artifactId>testcontainers-junit-jupiter</artifactId>
       <scope>test</scope>
     </dependency>
     <!-- /module:schema -->
