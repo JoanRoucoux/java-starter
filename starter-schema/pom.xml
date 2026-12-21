@@ -5,7 +5,7 @@
   <parent>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-parent</artifactId>
-    <version>4.2.0</version>
+    <version>4.2.1</version>
     <relativePath />
   </parent>
 
@@ -19,7 +19,7 @@
   <properties>
     <java.version>25</java.version>
     <spotless-maven-plugin.version>3.12.0</spotless-maven-plugin.version>
-    <palantir-java-format.version>2.96.0</palantir-java-format.version>
+    <palantir-java-format.version>2.103.0</palantir-java-format.version>
     <liquibase.url>jdbc:postgresql://localhost:5432/app</liquibase.url>
     <liquibase.username>app</liquibase.username>
     <liquibase.password>app</liquibase.password>
